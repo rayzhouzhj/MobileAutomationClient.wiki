@@ -9,3 +9,5 @@ Welcome to the MobileAutomation wiki!
    Project for test execution client. It will provide you an easier way to organise your test cases, group test cases into different category then use then whenever you start the test client; Trigger parallel testing or distribute testing on multiple devices, enable you to monitor the execution process and terminate any individual running scripts.   
 
 # Test Client Overview
+Run Main class under package com.github.testclient:
+![overview](https://drive.google.com/open?id=0BxtH8FlmKI-iSzZXRmV2YU5ZNHc)
