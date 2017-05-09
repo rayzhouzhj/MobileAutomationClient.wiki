@@ -10,4 +10,4 @@ Welcome to the MobileAutomation wiki!
 
 # Test Client Overview
 Run Main class under package com.github.testclient:
-![overview](https://drive.google.com/open?id=0BxtH8FlmKI-iSzZXRmV2YU5ZNHc)
+![overview](https://drive.google.com/file/d/0BxtH8FlmKI-iSzZXRmV2YU5ZNHc/view?usp=sharing)
