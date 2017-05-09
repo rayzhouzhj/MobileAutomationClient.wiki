@@ -10,4 +10,10 @@ Welcome to the MobileAutomation wiki!
 
 # Test Client Overview
 Run Main class under package com.github.testclient:
-![overview](https://drive.google.com/file/d/0BxtH8FlmKI-iSzZXRmV2YU5ZNHc/view?usp=sharing)
+![overview](https://lh6.googleusercontent.com/9oYelfMbQamL-8xyMEXcJ7yp8VssL7R4G1xMim4k_5tEMsZGW8QJ7M0zRRrIau8REvaKNrEU=w3360-h1760)
+
+Click on icon on Data column to parameterise Test Cases:
+ ![Test Data](https://lh6.googleusercontent.com/nvJHRjsgaD0uVzFX4JpoaQEuGUB4LtMTRGtaMuiihxJgkJxOjZfHfW_3owDR890E3ROyb4LG=w3360-h1760)
+
+Click on icon on last column(...) to view detail test steps:
+![Test Report](https://lh6.googleusercontent.com/A-aXTw2VTJmGSzw74okXOCCsYgknaWc7AN1qeTWYV9Wu5M-OC5qSYpep8PjEPRxLqzUn7aeB=w3360-h1760)
