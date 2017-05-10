@@ -21,5 +21,8 @@ Better Process Monitoring:
 Click on icon on Data column to parameterise Test Cases:
  ![Test Data](https://lh6.googleusercontent.com/nvJHRjsgaD0uVzFX4JpoaQEuGUB4LtMTRGtaMuiihxJgkJxOjZfHfW_3owDR890E3ROyb4LG=w3360-h1760)
 
+Real Time Log Monitoring:
+ ![Log Monitoring](https://lh4.googleusercontent.com/PGN2zxrD2UMAeFNeg0EF-PRxHGEq0iAgpu7aYTr-57oUT9zc9Xc0Lz67qDE4pm24LcMdG9_k=w3360-h1760)
+
 Click on icon on last column(...) to view detail test steps:
 ![Test Report](https://lh6.googleusercontent.com/NpzDiBIayRB5F9Yi51X0d5AQYIOdh7bpQjfVqxoJRnm19LjGro8zt7VSpvzo77GzE8Fy2pui=w3360-h1760)
