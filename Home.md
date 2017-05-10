@@ -9,11 +9,17 @@ Welcome to the MobileAutomation wiki!
    Project for test execution client. It will provide you an easier way to organise your test cases, group test cases into different category then use then whenever you start the test client; Trigger parallel testing or distribute testing on multiple devices, enable you to monitor the execution process and terminate any individual running scripts.   
 
 # Test Client Overview
-Run Main class under package com.github.testclient, you can simply drag and drop to the test suite table to add test cases from the test cases tree on the left:
-![overview](https://lh6.googleusercontent.com/9oYelfMbQamL-8xyMEXcJ7yp8VssL7R4G1xMim4k_5tEMsZGW8QJ7M0zRRrIau8REvaKNrEU=w3360-h1760)
+Run Main class under package com.github.testclient, option would be available for Distribute Test or Parallel Test:
+![Choose Device and Test Suite](https://lh4.googleusercontent.com/pDflZopOWVATw-EezSCYS33k64V1SV8qxABMbUZYEY6KgpvzryRhFg61NySZwhRpwZzqMSwi=w3360-h1760)
+
+you can simply drag and drop to the test suite table to add test cases from the test cases tree on the left:
+![overview](https://lh5.googleusercontent.com/D5IeIQqu_gMVl2Jj3xPb_TxYL2Iuko9NCZHf54ox-KZnNuyvUepTJ5XTrT2esFl9jqkyYA69=w3360-h1760)
+
+Better Process Monitoring:
+![ProcessMonitor](https://lh4.googleusercontent.com/7yViacmxBXmHQKN5z75lRgtJ21w8u3Jvri5K6yppmC_RHmWteIs24jPI-gszrjMx7QH6FvLo=w3360-h1760)
 
 Click on icon on Data column to parameterise Test Cases:
  ![Test Data](https://lh6.googleusercontent.com/nvJHRjsgaD0uVzFX4JpoaQEuGUB4LtMTRGtaMuiihxJgkJxOjZfHfW_3owDR890E3ROyb4LG=w3360-h1760)
 
 Click on icon on last column(...) to view detail test steps:
-![Test Report](https://lh6.googleusercontent.com/A-aXTw2VTJmGSzw74okXOCCsYgknaWc7AN1qeTWYV9Wu5M-OC5qSYpep8PjEPRxLqzUn7aeB=w3360-h1760)
+![Test Report](https://lh6.googleusercontent.com/NpzDiBIayRB5F9Yi51X0d5AQYIOdh7bpQjfVqxoJRnm19LjGro8zt7VSpvzo77GzE8Fy2pui=w3360-h1760)
