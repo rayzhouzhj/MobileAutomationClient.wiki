@@ -10,19 +10,22 @@ Welcome to the MobileAutomation wiki!
 
 # Test Client Overview
 Run Main class under package com.github.testclient, option would be available for Distribute Test or Parallel Test:
-![Choose Device and Test Suite](https://lh5.googleusercontent.com/X5Mt6NrEd6SpIawMmA3lRgSTklw8Q4egveO5ss4xe8BGkLIA1ASsVcftbECbCEhClK3EPmAg=w3360-h1760)
+![Choose Device and Test Suite](https://github.com/rayzhouzhj/MobileAutomation/blob/master/com-github-testclient/screenshots/Choose%20Device%20and%20Test%20Suite.png?raw=true)
 
 you can simply drag and drop to the test suite table to add test cases from the test cases tree on the left:
-![overview](https://lh5.googleusercontent.com/D5IeIQqu_gMVl2Jj3xPb_TxYL2Iuko9NCZHf54ox-KZnNuyvUepTJ5XTrT2esFl9jqkyYA69=w3360-h1760)
+![overview](https://github.com/rayzhouzhj/MobileAutomation/blob/master/com-github-testclient/screenshots/overview.png?raw=true)
 
 Better Process Monitoring:
-![ProcessMonitor](https://lh4.googleusercontent.com/7yViacmxBXmHQKN5z75lRgtJ21w8u3Jvri5K6yppmC_RHmWteIs24jPI-gszrjMx7QH6FvLo=w3360-h1760)
+![ProcessMonitor](https://github.com/rayzhouzhj/MobileAutomation/blob/master/com-github-testclient/screenshots/ProcessMonitor.png?raw=true)
+
+Scheduler Service:
+![Scheduler](https://github.com/rayzhouzhj/MobileAutomation/blob/master/com-github-testclient/screenshots/Scheduler.png?raw=true)
 
 Click on icon on Data column to parameterise Test Cases:
- ![Test Data](https://lh6.googleusercontent.com/nvJHRjsgaD0uVzFX4JpoaQEuGUB4LtMTRGtaMuiihxJgkJxOjZfHfW_3owDR890E3ROyb4LG=w3360-h1760)
+ ![Test Data](https://github.com/rayzhouzhj/MobileAutomation/blob/master/com-github-testclient/screenshots/Test%20Data.png?raw=true)
 
 Real Time Log Monitoring:
- ![Log Monitoring](https://lh4.googleusercontent.com/PGN2zxrD2UMAeFNeg0EF-PRxHGEq0iAgpu7aYTr-57oUT9zc9Xc0Lz67qDE4pm24LcMdG9_k=w3360-h1760)
+ ![Log Monitoring](https://github.com/rayzhouzhj/MobileAutomation/blob/master/com-github-testclient/screenshots/Log%20Monitoring.png?raw=true)
 
 Click on icon on last column(...) to view detail test steps:
-![Test Report](https://lh6.googleusercontent.com/NpzDiBIayRB5F9Yi51X0d5AQYIOdh7bpQjfVqxoJRnm19LjGro8zt7VSpvzo77GzE8Fy2pui=w3360-h1760)
+![Test Report](https://github.com/rayzhouzhj/MobileAutomation/blob/master/com-github-testclient/screenshots/Test%20Report.png?raw=true)
